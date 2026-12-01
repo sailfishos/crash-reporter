@@ -85,7 +85,8 @@ Page {
                 checked: PrivacySettings.coreDumping
                 //% "Create crash reports"
                 text: qsTrId("settings_crash-reporter_create reports")
-                //% "When an application crashes, a report is created including a core dump and other information to help the developers in tracing the bug."
+                //% "When an application crashes, a report is created including a core dump and other information "
+                //% "to help the developers in tracing the bug."
                 description: qsTrId("settings_crash-reporter_create reports_description")
                 onClicked: PrivacySettings.coreDumping = !PrivacySettings.coreDumping
             }
@@ -105,7 +106,8 @@ Page {
                 checked: PrivacySettings.autoDeleteDuplicates
                 //% "Auto-delete duplicates"
                 text: qsTrId("settings_crash-reporter_autodelete_duplicates")
-                //% "Each day, uploads only first 5 crash reports of an application. The others, likely duplicate, are deleted without being uploaded to conserve space."
+                //% "Each day, uploads only first 5 crash reports of an application. The others, likely duplicate, "
+                //% "are deleted without being uploaded to conserve space."
                 description: qsTrId("settings_crash-reporter_autodelete_duplicates_description")
                 onClicked: PrivacySettings.autoDeleteDuplicates = !PrivacySettings.autoDeleteDuplicates
             }
@@ -163,7 +165,9 @@ Page {
                 checked: PrivacySettings.allowMobileData
                 //% "Allow using mobile data"
                 text: qsTrId("settings_crash-reporter_use_mobile_data")
-                //% "Enables crash report transmissions through mobile network; additional charges from the network carrier may apply. When this option is off, WLAN connection must be available in order to send crash reports."
+                //% "Enables crash report transmissions through mobile network; additional charges from the network "
+                //% "carrier may apply. When this option is off, Wi-Fi connection must be available in order to "
+                //% "send crash reports."
                 description: qsTrId("settings_crash-reporter_use_mobile_data_description")
                 onClicked: PrivacySettings.allowMobileData = !PrivacySettings.allowMobileData
             }
